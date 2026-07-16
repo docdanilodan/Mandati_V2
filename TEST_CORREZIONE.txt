@@ -1,0 +1,3 @@
+Controllo sintattico Python: SUPERATO.
+Test parser sul caso PIROZZI ROSANNA: SUPERATO.
+Il testo "Controllo Contabile" viene escluso dai nominativi.
